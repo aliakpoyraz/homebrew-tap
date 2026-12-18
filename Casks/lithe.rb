@@ -1,6 +1,6 @@
 cask "lithe" do
   version "1.0.0"
-  sha256 "73904ad5ba3d030ae8340ec181260644565dc732e61489eb01a234183575d79a"
+  sha256 "df80f0e9b2e119278d8a2ca58d02d3a19ac84a1af50ede20b30b5e8eb820ab7d"
 
   url "https://github.com/aliakpoyraz/lithe/releases/download/v#{version}/Lithe-#{version}.zip"
   name "Lithe"
@@ -25,9 +25,4 @@ cask "lithe" do
     "~/Library/HTTPStorages/com.aliakpoyraz.lithe",
     "~/Library/Preferences/com.aliakpoyraz.lithe.plist",
   ]
-
-  caveats <<~EOS
-    The first time you open Lithe, macOS may ask you to confirm:
-    System Settings → Privacy & Security → Open Anyway. You only do this once.
-  EOS
 end
