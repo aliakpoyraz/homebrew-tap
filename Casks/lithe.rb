@@ -1,6 +1,6 @@
 cask "lithe" do
-  version "1.0.0"
-  sha256 "df80f0e9b2e119278d8a2ca58d02d3a19ac84a1af50ede20b30b5e8eb820ab7d"
+  version "1.0.1"
+  sha256 "eea97bebaacc74ae5738f850d7287f38555410f1914b2bfe2da4bbb697f66ad9"
 
   url "https://github.com/aliakpoyraz/lithe/releases/download/v#{version}/Lithe-#{version}.zip"
   name "Lithe"
@@ -12,6 +12,7 @@ cask "lithe" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
