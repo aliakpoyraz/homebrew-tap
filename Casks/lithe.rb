@@ -1,6 +1,6 @@
 cask "lithe" do
-  version "1.2.0"
-  sha256 "c9e3f287a7255c173931705b91fdade6547839fca4d6f876ef9b03bde60e8a21"
+  version "1.3.0"
+  sha256 "ded2aa88cf76c125ccd682162601f59221d5156543fd974c16cb37511f21c50a"
 
   url "https://github.com/aliakpoyraz/lithe/releases/download/v#{version}/Lithe-#{version}.zip"
   name "Lithe"
